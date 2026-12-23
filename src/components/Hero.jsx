@@ -94,7 +94,7 @@ function Hero() {
               className="mt-7 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 max-w-sm sm:max-w-none mx-auto lg:mx-0"
             >
               <motion.a
-                href="/Peter-updated-Resume-New.New.pdf"
+                href="/Peter-updated-Resume-New-2.pdf"
                 download
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.98 }}
