@@ -43,7 +43,7 @@ function About() {
           <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg text-[var(--text-secondary)] leading-relaxed">
             I am{" "}
             <span className="font-semibold text-[var(--text-primary)]">
-              Adebayo Peter Oluwagbemileke
+              Peter Oluwagbemileke Adebayo
             </span>
             , a frontend and mobile application developer experienced in
             building responsive web applications with HTML, CSS, Sass,
